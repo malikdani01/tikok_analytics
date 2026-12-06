@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "ClipStudio",
+      "hasCanvas": false,
+      "bodyTextLen": 623,
+      "bodyTextHash": "6a2db0b9604904ae994e860b269980d19d507fc59b23355163802e485fc5a28a",
+      "bodyTextPrefix": "+ 497.7K 2,187 23.6K 33.1K Marco Ellison Window light, cold crea",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "ClipStudio",
+      "hasCanvas": false,
+      "bodyTextLen": 623,
+      "bodyTextHash": "6a2db0b9604904ae994e860b269980d19d507fc59b23355163802e485fc5a28a",
+      "bodyTextPrefix": "+ 497.7K 2,187 23.6K 33.1K Marco Ellison Window light, cold crea",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

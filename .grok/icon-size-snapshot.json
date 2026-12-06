@@ -1,0 +1,17 @@
+{
+  "savedAt": "2026-11-13T15:45:00+05:00",
+  "note": "Restore these classNames exactly if the user says reverse.",
+  "app-shell.tsx": {
+    "HomeIcon": "size-[30px]",
+    "FriendsIcon": "h-7 w-[34px]",
+    "CreateButton": "mx-auto mb-2 block h-[34px] w-[58px]",
+    "InboxIcon": "size-[31px]",
+    "ProfileIcon": "size-7"
+  },
+  "for-you.tsx": {
+    "HeartIcon": "size-9",
+    "CommentIcon": "h-8 w-[38px]",
+    "SaveIcon": "size-8",
+    "ShareIcon": "size-8"
+  }
+}
